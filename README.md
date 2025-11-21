@@ -1,16 +1,21 @@
-## Hi there 👋
+Application Support Engineer with 4+ years of experience in troubleshooting, production deployments, and incident management — now expanding into Cloud Support and ML/MLOps.
 
-<!--
-**Abhibycode/Abhibycode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in:
+• Application troubleshooting, RCA, incident handling  
+• AWS, Docker, Jenkins, Git, CI/CD  
+• Networking (TCP/IP, VPNs, SSH), Linux  
+• Python scripting & automation  
+• Oracle SQL and backend debugging  
 
-Here are some ideas to get you started:
+Recently completed the **Machine Learning Specialization by Andrew Ng**, and I'm building hands-on ML and MLOps projects involving:
+• End-to-end model deployment (FastAPI + Docker)  
+• Model tracking & monitoring (MLflow)  
+• CI/CD automation  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m actively seeking roles in:  
+- Application Support  
+- Cloud Support (AWS)  
+- Platform/Tech Operations  
+- Junior ML Ops / ML Support  
+
+📍 Based in India | Open to Remote & UK/US Shift Roles  
